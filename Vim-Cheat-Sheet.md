@@ -9,5 +9,5 @@ Helpful Tools in Vim:
 | g + ] | List all tags for highlighted tag. |
 | ctrl + W ctrl + ] | Open tag in horizontal split |
 | g + d | Goto definition |
-| g + D | Goto global defintion |
+| g + D | Goto global definition |
 
