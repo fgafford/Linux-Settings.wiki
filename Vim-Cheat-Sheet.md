@@ -12,12 +12,20 @@ Helpful Tools in Vim:
 | g + D | Goto global definition |
 
 ## Bash Cheat Sheet
+
+### CLI navigation
+
 | Key | Action |
 |---|---|
 | ctrl + a | Goto beginning of line |
 | ctrl + e | Goto end of line |
 | alt + b | Go back one word |
 | alt + f | Go forward one word |
+
+### CLI manipulation
+
+| Key | Action |
+|---|---|
 | ctrl + w | Delete one word backword |
 | alt + d | Delete one word forward  |
 | ctrl + u | Delete full line backword  |
