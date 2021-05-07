@@ -11,3 +11,15 @@ Helpful Tools in Vim:
 | g + d | Goto definition |
 | g + D | Goto global definition |
 
+## Bash Cheat Sheet
+| Key | Action |
+|---|---|
+| ctrl + a | Goto beginning of line |
+| ctrl + e | Goto end of line |
+| alt + b | Go back one word |
+| alt + f | Go forward one word |
+| ctrl + w | Delete one word backword |
+| alt + d | Delete one word forward  |
+| ctrl + u | Delete full line backword  |
+| ctrl + k | Delete full line forward  |
+| ctrl + y | Paste deleted text back in  |
