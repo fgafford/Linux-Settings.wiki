@@ -1,6 +1,6 @@
 Helpful Tools in Vim:
 
-## ctags
+## VIM (ctags)
 
 | Key | Action |
 |---|---|
