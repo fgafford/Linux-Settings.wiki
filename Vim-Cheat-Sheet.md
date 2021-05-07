@@ -11,6 +11,8 @@ Helpful Tools in Vim:
 | g + d | Goto definition |
 | g + D | Goto global definition |
 
+--------------
+
 ## Bash Cheat Sheet
 
 ### CLI navigation
