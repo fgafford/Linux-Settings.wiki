@@ -1,6 +1,8 @@
 Helpful Tools in Vim:
 
-## VIM (ctags)
+## VIM 
+
+### ctags
 
 | Key | Action |
 |---|---|
@@ -33,3 +35,8 @@ Helpful Tools in Vim:
 | ctrl + u | Delete full line backword  |
 | ctrl + k | Delete full line forward  |
 | ctrl + y | Paste deleted text back in  |
+
+### Argument Manipulation:
+| Key | Action |
+|---|---|
+| !* | All arguments from last command |
