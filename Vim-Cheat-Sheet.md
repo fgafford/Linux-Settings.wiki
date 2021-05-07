@@ -39,4 +39,6 @@ Helpful Tools in Vim:
 ### Argument Manipulation:
 | Key | Action |
 |---|---|
+| !! | Entire last command |
+| !$ | Final arg or last command |
 | !* | All arguments from last command |
